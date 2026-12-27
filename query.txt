@@ -1,0 +1,165 @@
+
+-- =====================================
+-- 1. CREATE DATABASE
+-- =====================================
+
+CREATE DATABASE STUDENT;
+
+USE STUDENT;
+
+
+-- =====================================
+-- 2. CREATE STUDENT_DETAILS TABLE
+-- =====================================
+
+CREATE TABLE STUDENT_DETAILS (
+    ROLLNO INT PRIMARY KEY,
+    NAME VARCHAR(30),
+    GENDER CHAR(1),
+    AGE INT,
+    DEPT VARCHAR(30),
+    DOA DATE,
+    FEES DECIMAL(8,2)
+);
+
+INSERT INTO STUDENT_DETAILS
+VALUES
+(1, 'ARUN', 'M', 24, 'COMPUTER', '1997-01-10', 120.00),
+(2, 'ANKIT', 'M', 21, 'HISTORY', '1998-03-24', 200.00),
+(3, 'ANU', 'F', 20, 'HINDI', '1996-12-12', 300.00),
+(4, 'BALA', 'M', 19, NULL, '1999-07-01', 400.00),
+(5, 'CHARAN', 'M', 18, 'HINDI', '1997-09-05', 250.00),
+(6, 'DEEPA', 'F', 19, 'HISTORY', '1997-06-27', 300.00),
+(7, 'DINESH', 'M', 22, 'COMPUTER', '1997-02-25', 210.00),
+(8, 'USHA', 'F', 23, NULL, '1997-07-31', 200.00);
+
+
+-- =====================================
+-- 3. CREATE EMPLOYEE TABLE
+-- =====================================
+
+CREATE TABLE EMPLOYEE (
+    EmployeeId VARCHAR(10),
+    Name VARCHAR(50),
+    Sales INT,
+    JobId INT
+);
+
+INSERT INTO EMPLOYEE
+VALUES
+('E1', 'SAMIT SINHA', 1100000, 102),
+('E2', 'VIJAY SINGH TOMAR', 1300000, 101),
+('E3', 'AJAY RAJPAL', 1400000, 103),
+('E4', 'MOHIT RAMNANI', 1250000, 102),
+('E5', 'SHAILJA SINGH', 1450000, 103);
+
+
+-- =====================================
+-- 4. CREATE JOB TABLE
+-- =====================================
+
+CREATE TABLE JOB (
+    JobId INT PRIMARY KEY,
+    JobTitle VARCHAR(50),
+    Salary INT
+);
+
+INSERT INTO JOB
+VALUES
+(101, 'President', 200000),
+(102, 'Vice President', 125000),
+(103, 'Administration Assistant', 80000),
+(104, 'Accounting Manager', 70000),
+(105, 'Accountant', 65000),
+(106, 'Sales Manager', 80000);
+
+
+-- =====================================
+-- 5. CREATE STORE TABLE
+-- =====================================
+
+CREATE TABLE STORE (
+    StoreId VARCHAR(10) PRIMARY KEY,
+    Name VARCHAR(50),
+    Location VARCHAR(50),
+    City VARCHAR(30),
+    NoOfEmp INT,
+    DateOpened DATE,
+    SalesAmount DECIMAL(12,2)
+);
+
+INSERT INTO STORE
+VALUES
+('S101', 'Planetfashion', 'KarolBagh', 'Delhi', 7, '2015-10-16', 300000),
+('S102', 'Trends', 'NehruNagar', 'Mumbai', 11, '2015-08-09', 400000),
+('S103', 'Vogue', 'Vikas Vihar', 'Delhi', 10, '2015-06-27', 200000),
+('S104', 'Superfashion', 'DefenceColony', 'Delhi', 8, '2015-02-18', 450000),
+('S105', 'Rage', 'Bandra', 'Mumbai', 5, '2015-09-22', 600000);
+
+
+-- =====================================
+-- 6. CREATE UNIFORM TABLE
+-- =====================================
+
+CREATE TABLE UNIFORM (
+    UCODE INT PRIMARY KEY,
+    UNAME VARCHAR(30),
+    UCOLOR VARCHAR(20),
+    STOCKDATE DATE
+);
+
+INSERT INTO UNIFORM
+VALUES
+(1, 'SHIRT', 'WHITE', '2021-03-31'),
+(2, 'PANT', 'BLACK', '2020-01-01'),
+(3, 'SKIRT', 'GREY', '2021-02-18'),
+(4, 'TIE', 'BLUE', '2019-01-01'),
+(5, 'SOCKS', 'BLUE', '2019-03-19'),
+(6, 'BELT', 'BLUE', '2017-12-09');
+
+
+-- =====================================
+-- 7. CREATE UNIFORM_PRICE TABLE
+-- =====================================
+
+CREATE TABLE UNIFORM_PRICE (
+    UCODE INT,
+    SIZE VARCHAR(10),
+    PRICE DECIMAL(8,2),
+    COMPANY VARCHAR(30)
+);
+
+INSERT INTO UNIFORM_PRICE
+VALUES
+(1, 'M', 500, 'RAYMOND'),
+(1, 'L', 580, 'MATTEX'),
+(2, 'XL', 620, 'MATTEX'),
+(2, 'M', 810, 'YASIN'),
+(2, 'L', 940, 'RAYMOND'),
+(3, 'M', 770, 'YASIN'),
+(3, 'L', 830, 'GALIN'),
+(4, 'S', 150, 'MATTEX');
+
+
+-- =====================================
+-- 8. DISPLAY ALL TABLES
+-- =====================================
+
+SHOW TABLES;
+
+
+-- =====================================
+-- 9. DISPLAY ALL RECORDS
+-- =====================================
+
+SELECT * FROM STUDENT_DETAILS;
+
+SELECT * FROM EMPLOYEE;
+
+SELECT * FROM JOB;
+
+SELECT * FROM STORE;
+
+SELECT * FROM UNIFORM;
+
+SELECT * FROM UNIFORM_PRICE;
