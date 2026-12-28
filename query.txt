@@ -3,9 +3,9 @@
 -- 1. CREATE DATABASE
 -- =====================================
 
-CREATE DATABASE STUDENT;
+CREATE DATABASE EXAM ;
 
-USE STUDENT;
+USE EXAM;
 
 
 -- =====================================
