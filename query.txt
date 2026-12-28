@@ -1,4 +1,4 @@
-
+DROP DATABASE EXAM;
 -- =====================================
 -- 1. CREATE DATABASE
 -- =====================================
@@ -163,3 +163,4 @@ SELECT * FROM STORE;
 SELECT * FROM UNIFORM;
 
 SELECT * FROM UNIFORM_PRICE;
+DROP DATABASE EXAM;
